@@ -1,0 +1,6 @@
+{
+  "name": "My Network Information",
+  "description": "A modern, interactive network diagnostic web app to view public IP address, geolocation, ISP details, and learn core networking concepts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
